@@ -1,0 +1,61 @@
+{
+  "dil": "tr",
+  "etiketciler": [
+    "etiketci_1",
+    "etiketci_2",
+    "kalibrasyon"
+  ],
+  "sorular": {
+    "memnuniyetsiz": {
+      "madde": 152,
+      "fleiss_kappa_uc_sinif": 0.4031,
+      "fleiss_kappa_evet_digeri": 0.3667,
+      "ikili_cohen_kappa": {
+        "etiketci_1__etiketci_2": {
+          "n": 152,
+          "ham_uyum": 0.8355,
+          "kappa": 0.7257
+        },
+        "etiketci_1__kalibrasyon": {
+          "n": 152,
+          "ham_uyum": 0.5,
+          "kappa": 0.2264
+        },
+        "etiketci_2__kalibrasyon": {
+          "n": 152,
+          "ham_uyum": 0.6053,
+          "kappa": 0.3251
+        }
+      },
+      "cogunluk_evet": 47,
+      "yalniz_kalibrasyon_evet": 48,
+      "asillar_evet_kalibrasyon_degil": 5
+    },
+    "tekrar": {
+      "madde": 152,
+      "fleiss_kappa_uc_sinif": 0.4764,
+      "fleiss_kappa_evet_digeri": 0.4747,
+      "ikili_cohen_kappa": {
+        "etiketci_1__etiketci_2": {
+          "n": 152,
+          "ham_uyum": 0.8355,
+          "kappa": 0.6641
+        },
+        "etiketci_1__kalibrasyon": {
+          "n": 152,
+          "ham_uyum": 0.7105,
+          "kappa": 0.4146
+        },
+        "etiketci_2__kalibrasyon": {
+          "n": 152,
+          "ham_uyum": 0.6776,
+          "kappa": 0.3687
+        }
+      },
+      "cogunluk_evet": 57,
+      "yalniz_kalibrasyon_evet": 24,
+      "asillar_evet_kalibrasyon_degil": 10
+    }
+  },
+  "not": "Çoğunluk: üç kişiden en az ikisi 'evet'. Fleiss kappa üç sınıfta 'emin değilim'i ayrı sınıf, evet/diğeri sürümünde 'hayır' sayar. Asıl sonuç iki bağımsız etiketçiden gelir; bu dosya dayanıklılık kontrolüdür."
+}

@@ -1,0 +1,36 @@
+{
+  "dil": "en",
+  "etiketciler": [
+    "etiketci_1",
+    "etiketci_2",
+    "kalibrasyon"
+  ],
+  "sorular": {
+    "memnuniyetsiz": {
+      "madde": 299,
+      "fleiss_kappa_uc_sinif": 0.4106,
+      "fleiss_kappa_evet_digeri": 0.3841,
+      "ikili_cohen_kappa": {
+        "etiketci_1__etiketci_2": {
+          "n": 299,
+          "ham_uyum": 0.8629,
+          "kappa": 0.7835
+        },
+        "etiketci_1__kalibrasyon": {
+          "n": 299,
+          "ham_uyum": 0.5318,
+          "kappa": 0.219
+        },
+        "etiketci_2__kalibrasyon": {
+          "n": 299,
+          "ham_uyum": 0.5452,
+          "kappa": 0.236
+        }
+      },
+      "cogunluk_evet": 119,
+      "yalniz_kalibrasyon_evet": 87,
+      "asillar_evet_kalibrasyon_degil": 26
+    }
+  },
+  "not": "Çoğunluk: üç kişiden en az ikisi 'evet'. Fleiss kappa üç sınıfta 'emin değilim'i ayrı sınıf, evet/diğeri sürümünde 'hayır' sayar. Asıl sonuç iki bağımsız etiketçiden gelir; bu dosya dayanıklılık kontrolüdür."
+}

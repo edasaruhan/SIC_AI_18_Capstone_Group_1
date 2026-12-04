@@ -11,8 +11,10 @@ Program yöneticisinin makalesi için istenen beş iş. Kararlar K54 ve K55'te; 
 - **Veri örtüşmesi denetimi** (`scripts/check_overlap.py`, K55): tur modelinin eğitim sohbetleri (WildChat 4.8M) ile replay'deki 20.000 WildFeedback sohbeti metin anahtarlarıyla karşılaştırılır (WildFeedback'te kimlik yok). 1.345 sohbet (%6,7) eğitimde birebir var, 1.383'ü (%6,9) ilk iki mesajıyla. Bunlar çıkarılınca kart 100 sohbette 23,77 → 22,79, isabet %30,21 → %29,60 (tabana göre 6,0 → 6,1 kat). Sonuçlar `outputs/overlap_check.json`, `outputs/replay_eval_ortusmesiz.json`, `outputs/replay_eval_ortusmesiz_siki.json`.
 - **Öneri düzeyinde replay tablosu**: `evaluate_replay.py --csv` her kart ve şerit için bir satır yazar (`outputs/replay_cards.csv`; sohbet numarası, metin özeti, politika, öneri ve kart türü, tur, o ve sonraki turun memnuniyetsizlik etiketi, isabet). `--exclude` ve `--out` seçenekleri.
 - **MultiTurn Feedback** (183 sohbet, insan etiketli, CC BY 4.0) `evaluate_external_labels.py --only multiturn`: insan etiketiyle kartların 27/27'si memnuniyetsiz turda ya da sonrakinde; yalnızca sonraki mesajla 14/18.
-- **Kör etiketleme paketleri** (`scripts/make_label_packages.py`): İngilizcede 300, Türkçede 152 mesaj; katmanlı örneklem; A ve B için internet gerektirmeyen tek dosyalık etiketleme aracı; metinsiz anahtar dosyası. Analiz `scripts/analyze_labels.py` (Cohen kappa, ağırlıklı kesinlik ve yakalama, Wilson aralıkları).
+- **Kör etiketleme paketleri** (`scripts/make_label_packages.py`): İngilizcede 299, Türkçede 152 mesaj; katmanlı örneklem; A ve B için internet gerektirmeyen tek dosyalık etiketleme aracı; metinsiz anahtar dosyası. Analiz `scripts/analyze_labels.py` (Cohen kappa, ağırlıklı kesinlik ve yakalama, Wilson aralıkları).
 - **Saha çalışması modu** (K54): varsayılan kapalı. Katılımcı kodu ve onamla başlar, 14 gün sürer. Sohbet düzeyinde rastgele gizleme (öneriler sohbetlerin yarısında gösterilmez, `gizlendi_rastgele` sayılır), metinsiz ve izinli listeyle denetlenen yerel olay günlüğü (arka plan çalışanı tek yazıcı), kısa anket kutusu, katılımcı sayfası (`study.html`: katıl, durum, indir, ayrıl, sil). Analiz `scripts/analyze_field_study.py`.
+- **İnsan etiketleri ve sonuçları**: projeden habersiz iki kişinin etiketleri (`outputs/etiketler/`), analiz çıktıları `outputs/insan_etiketi_en.json` ve `insan_etiketi_tr.json`. Uyum kappa 0,78 (İngilizce), 0,73 ve 0,66 (Türkçe memnuniyetsizlik ve tekrar). Kart isabeti insan etiketiyle %24 ile %26, WildFeedback'e göre %20; Türkçede onarım sinyali %54 ile %58, benzer sinyali %84 ile %94.
+- **Üç etiketçili dayanıklılık kontrolü** (`scripts/majority_labels.py`): geliştiricinin kalibrasyon etiketleri üçüncü etiketçi olarak eklenip çoğunluk oyu alınır; sonuçlar değişmiyor. Çıktılar `outputs/insan_etiketi_uc_etiketci_<dil>.json` ve `outputs/insan_etiketi_<dil>_cogunluk.json`.
 - Gizlilik politikasına saha çalışması bölümü; pencerenin Ayarlar bölümüne "Saha çalışması" bağlantısı.
 
 ### Değişti
@@ -21,7 +23,7 @@ Program yöneticisinin makalesi için istenen beş iş. Kararlar K54 ve K55'te; 
 
 ### Testler
 
-- Eklenti 764 test (50 dosya): saha çalışması için 22 yeni test (uçtan uca kontrol ve gösterme kolu, anket zamanlaması, metin sızıntısı, katılımcı sayfası, anket kutusu). Python 201 test (1'i veri gerektirdiği için atlanır): etiket analizi, MultiTurn Feedback eşlemesi ve saha analizi için yeni testler.
+- Eklenti 764 test (50 dosya): saha çalışması için 22 yeni test (uçtan uca kontrol ve gösterme kolu, anket zamanlaması, metin sızıntısı, katılımcı sayfası, anket kutusu). Python 201 test (1'i veri gerektirdiği için atlanır): etiket analizi, MultiTurn Feedback eşlemesi ve saha analizi için yeni testler. Çoğunluk oyu ve Fleiss kappa için 2 test daha eklendi.
 - Uçtan uca tarayıcı denemesi: eklenti Chromium'a yüklendi, katılımcı sayfasından başlatıldı, sahte sohbet sayfasında iki kol da çıktı, indirilen dosyada metin yok.
 
 ## Teslim turu: anlam desteği, ölçümlü son kurallar ve yayın hazırlığı (19 ile 27 Kasım)

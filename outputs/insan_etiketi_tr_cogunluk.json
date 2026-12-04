@@ -1,0 +1,293 @@
+{
+  "dil": "tr",
+  "anahtar_madde": 152,
+  "uyum": {
+    "memnuniyetsiz": {
+      "ortak_madde": 152,
+      "uc_sinif": {
+        "n": 152,
+        "ham_uyum": 0.8355,
+        "kappa": 0.7257
+      },
+      "iki_sinif_emin_degilim_hayir": {
+        "n": 152,
+        "ham_uyum": 0.9013,
+        "kappa": 0.7537
+      },
+      "emin_olunanlarda": {
+        "n": 113,
+        "ham_uyum": 0.9823,
+        "kappa": 0.9586
+      },
+      "emin_degilim_A": 36,
+      "emin_degilim_B": 19
+    },
+    "tekrar": {
+      "ortak_madde": 152,
+      "uc_sinif": {
+        "n": 152,
+        "ham_uyum": 0.8355,
+        "kappa": 0.6641
+      },
+      "iki_sinif_emin_degilim_hayir": {
+        "n": 152,
+        "ham_uyum": 0.8487,
+        "kappa": 0.6709
+      },
+      "emin_olunanlarda": {
+        "n": 146,
+        "ham_uyum": 0.863,
+        "kappa": 0.7043
+      },
+      "emin_degilim_A": 2,
+      "emin_degilim_B": 5
+    }
+  },
+  "etiketlenen": {
+    "A": 152,
+    "B": 152
+  },
+  "sonuclar": {
+    "kati": {
+      "taban_memnuniyetsiz": {
+        "n": 75,
+        "evet": 4,
+        "oran": 0.0533,
+        "aralik_95": [
+          0.0209,
+          0.1293
+        ]
+      },
+      "taban_tekrar": {
+        "n": 75,
+        "evet": 9,
+        "oran": 0.12,
+        "aralik_95": [
+          0.0644,
+          0.2126
+        ]
+      },
+      "onarim_sinyali": {
+        "kesinlik_memnuniyetsiz": {
+          "n": 50,
+          "evet": 27,
+          "oran": 0.54,
+          "aralik_95": [
+            0.404,
+            0.6703
+          ]
+        },
+        "P_memnuniyetsiz_sinyal_yok": {
+          "n": 71,
+          "evet": 3,
+          "oran": 0.0423,
+          "aralik_95": [
+            0.0145,
+            0.117
+          ]
+        },
+        "yakalama_agirlikli": 0.481
+      },
+      "tekrar_sinyali": {
+        "kesinlik_tekrar": {
+          "n": 31,
+          "evet": 26,
+          "oran": 0.8387,
+          "aralik_95": [
+            0.6737,
+            0.9291
+          ]
+        },
+        "P_tekrar_sinyal_yok": {
+          "n": 72,
+          "evet": 6,
+          "oran": 0.0833,
+          "aralik_95": [
+            0.0388,
+            0.1701
+          ]
+        },
+        "yakalama_agirlikli": 0.2343,
+        "memnuniyetsiz_orani": {
+          "n": 31,
+          "evet": 4,
+          "oran": 0.129,
+          "aralik_95": [
+            0.0513,
+            0.2885
+          ]
+        }
+      },
+      "eklenti_onerisi_olan_maddeler": {
+        "n": 31,
+        "evet": 9,
+        "oran": 0.2903,
+        "aralik_95": [
+          0.161,
+          0.4659
+        ]
+      }
+    },
+    "gevsek": {
+      "taban_memnuniyetsiz": {
+        "n": 75,
+        "evet": 9,
+        "oran": 0.12,
+        "aralik_95": [
+          0.0644,
+          0.2126
+        ]
+      },
+      "taban_tekrar": {
+        "n": 75,
+        "evet": 19,
+        "oran": 0.2533,
+        "aralik_95": [
+          0.1686,
+          0.3621
+        ]
+      },
+      "onarim_sinyali": {
+        "kesinlik_memnuniyetsiz": {
+          "n": 50,
+          "evet": 29,
+          "oran": 0.58,
+          "aralik_95": [
+            0.4423,
+            0.7063
+          ]
+        },
+        "P_memnuniyetsiz_sinyal_yok": {
+          "n": 71,
+          "evet": 8,
+          "oran": 0.1127,
+          "aralik_95": [
+            0.0582,
+            0.2069
+          ]
+        },
+        "yakalama_agirlikli": 0.272
+      },
+      "tekrar_sinyali": {
+        "kesinlik_tekrar": {
+          "n": 31,
+          "evet": 29,
+          "oran": 0.9355,
+          "aralik_95": [
+            0.7928,
+            0.9821
+          ]
+        },
+        "P_tekrar_sinyal_yok": {
+          "n": 72,
+          "evet": 16,
+          "oran": 0.2222,
+          "aralik_95": [
+            0.1417,
+            0.3309
+          ]
+        },
+        "yakalama_agirlikli": 0.1134,
+        "memnuniyetsiz_orani": {
+          "n": 31,
+          "evet": 13,
+          "oran": 0.4194,
+          "aralik_95": [
+            0.2642,
+            0.5923
+          ]
+        }
+      },
+      "eklenti_onerisi_olan_maddeler": {
+        "n": 31,
+        "evet": 16,
+        "oran": 0.5161,
+        "aralik_95": [
+          0.3484,
+          0.6803
+        ]
+      }
+    },
+    "uzlasma": {
+      "taban_memnuniyetsiz": {
+        "n": 75,
+        "evet": 9,
+        "oran": 0.12,
+        "aralik_95": [
+          0.0644,
+          0.2126
+        ]
+      },
+      "taban_tekrar": {
+        "n": 75,
+        "evet": 16,
+        "oran": 0.2133,
+        "aralik_95": [
+          0.1358,
+          0.3188
+        ]
+      },
+      "onarim_sinyali": {
+        "kesinlik_memnuniyetsiz": {
+          "n": 50,
+          "evet": 27,
+          "oran": 0.54,
+          "aralik_95": [
+            0.404,
+            0.6703
+          ]
+        },
+        "P_memnuniyetsiz_sinyal_yok": {
+          "n": 71,
+          "evet": 8,
+          "oran": 0.1127,
+          "aralik_95": [
+            0.0582,
+            0.2069
+          ]
+        },
+        "yakalama_agirlikli": 0.2581
+      },
+      "tekrar_sinyali": {
+        "kesinlik_tekrar": {
+          "n": 31,
+          "evet": 29,
+          "oran": 0.9355,
+          "aralik_95": [
+            0.7928,
+            0.9821
+          ]
+        },
+        "P_tekrar_sinyal_yok": {
+          "n": 72,
+          "evet": 13,
+          "oran": 0.1806,
+          "aralik_95": [
+            0.1087,
+            0.2848
+          ]
+        },
+        "yakalama_agirlikli": 0.136,
+        "memnuniyetsiz_orani": {
+          "n": 31,
+          "evet": 13,
+          "oran": 0.4194,
+          "aralik_95": [
+            0.2642,
+            0.5923
+          ]
+        }
+      },
+      "eklenti_onerisi_olan_maddeler": {
+        "n": 31,
+        "evet": 16,
+        "oran": 0.5161,
+        "aralik_95": [
+          0.3484,
+          0.6803
+        ]
+      }
+    }
+  },
+  "not": "Katı altın etiket: iki etiketleyici de 'evet'. Gevşek: en az biri 'evet'. 'uzlasma' yalnızca uzlaşma dosyası verildiyse. Aralıklar %95 Wilson."
+}

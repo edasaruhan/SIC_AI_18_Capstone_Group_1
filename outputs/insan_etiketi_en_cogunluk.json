@@ -1,0 +1,297 @@
+{
+  "dil": "en",
+  "anahtar_madde": 299,
+  "uyum": {
+    "memnuniyetsiz": {
+      "ortak_madde": 299,
+      "uc_sinif": {
+        "n": 299,
+        "ham_uyum": 0.8629,
+        "kappa": 0.7835
+      },
+      "iki_sinif_emin_degilim_hayir": {
+        "n": 299,
+        "ham_uyum": 0.9197,
+        "kappa": 0.8303
+      },
+      "emin_olunanlarda": {
+        "n": 226,
+        "ham_uyum": 0.9779,
+        "kappa": 0.9555
+      },
+      "emin_degilim_A": 53,
+      "emin_degilim_B": 57
+    }
+  },
+  "etiketlenen": {
+    "A": 299,
+    "B": 299
+  },
+  "sonuclar": {
+    "kati": {
+      "taban_insan": {
+        "n": 100,
+        "evet": 13,
+        "oran": 0.13,
+        "aralik_95": [
+          0.0776,
+          0.2098
+        ]
+      },
+      "taban_wildfeedback_ayni_maddeler": {
+        "n": 100,
+        "evet": 5,
+        "oran": 0.05,
+        "aralik_95": [
+          0.0215,
+          0.1118
+        ]
+      },
+      "wildfeedback": {
+        "kesinlik_P_insan_evet_WF1": {
+          "n": 105,
+          "evet": 75,
+          "oran": 0.7143,
+          "aralik_95": [
+            0.6215,
+            0.7919
+          ]
+        },
+        "P_insan_evet_WF0": {
+          "n": 95,
+          "evet": 9,
+          "oran": 0.0947,
+          "aralik_95": [
+            0.0506,
+            0.1703
+          ]
+        },
+        "yakalama_agirlikli": 0.3212,
+        "rastgele_katmanda_uyum": {
+          "n": 100,
+          "ham_uyum": 0.9,
+          "kappa": 0.4012
+        }
+      },
+      "eklenti": {
+        "serit": {
+          "insan_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 6,
+            "oran": 0.12,
+            "aralik_95": [
+              0.0562,
+              0.2381
+            ]
+          },
+          "wildfeedback_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 12,
+            "oran": 0.24,
+            "aralik_95": [
+              0.143,
+              0.3741
+            ]
+          }
+        },
+        "kart": {
+          "insan_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 12,
+            "oran": 0.24,
+            "aralik_95": [
+              0.143,
+              0.3741
+            ]
+          },
+          "wildfeedback_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 10,
+            "oran": 0.2,
+            "aralik_95": [
+              0.1124,
+              0.3304
+            ]
+          }
+        }
+      }
+    },
+    "gevsek": {
+      "taban_insan": {
+        "n": 100,
+        "evet": 17,
+        "oran": 0.17,
+        "aralik_95": [
+          0.1089,
+          0.2555
+        ]
+      },
+      "taban_wildfeedback_ayni_maddeler": {
+        "n": 100,
+        "evet": 5,
+        "oran": 0.05,
+        "aralik_95": [
+          0.0215,
+          0.1118
+        ]
+      },
+      "wildfeedback": {
+        "kesinlik_P_insan_evet_WF1": {
+          "n": 105,
+          "evet": 85,
+          "oran": 0.8095,
+          "aralik_95": [
+            0.724,
+            0.8732
+          ]
+        },
+        "P_insan_evet_WF0": {
+          "n": 95,
+          "evet": 13,
+          "oran": 0.1368,
+          "aralik_95": [
+            0.0817,
+            0.2202
+          ]
+        },
+        "yakalama_agirlikli": 0.2707,
+        "rastgele_katmanda_uyum": {
+          "n": 100,
+          "ham_uyum": 0.86,
+          "kappa": 0.3103
+        }
+      },
+      "eklenti": {
+        "serit": {
+          "insan_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 16,
+            "oran": 0.32,
+            "aralik_95": [
+              0.2076,
+              0.4581
+            ]
+          },
+          "wildfeedback_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 12,
+            "oran": 0.24,
+            "aralik_95": [
+              0.143,
+              0.3741
+            ]
+          }
+        },
+        "kart": {
+          "insan_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 13,
+            "oran": 0.26,
+            "aralik_95": [
+              0.1587,
+              0.3955
+            ]
+          },
+          "wildfeedback_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 10,
+            "oran": 0.2,
+            "aralik_95": [
+              0.1124,
+              0.3304
+            ]
+          }
+        }
+      }
+    },
+    "uzlasma": {
+      "taban_insan": {
+        "n": 100,
+        "evet": 14,
+        "oran": 0.14,
+        "aralik_95": [
+          0.0853,
+          0.2214
+        ]
+      },
+      "taban_wildfeedback_ayni_maddeler": {
+        "n": 100,
+        "evet": 5,
+        "oran": 0.05,
+        "aralik_95": [
+          0.0215,
+          0.1118
+        ]
+      },
+      "wildfeedback": {
+        "kesinlik_P_insan_evet_WF1": {
+          "n": 105,
+          "evet": 84,
+          "oran": 0.8,
+          "aralik_95": [
+            0.7135,
+            0.8653
+          ]
+        },
+        "P_insan_evet_WF0": {
+          "n": 95,
+          "evet": 10,
+          "oran": 0.1053,
+          "aralik_95": [
+            0.0582,
+            0.183
+          ]
+        },
+        "yakalama_agirlikli": 0.3228,
+        "rastgele_katmanda_uyum": {
+          "n": 100,
+          "ham_uyum": 0.89,
+          "kappa": 0.375
+        }
+      },
+      "eklenti": {
+        "serit": {
+          "insan_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 14,
+            "oran": 0.28,
+            "aralik_95": [
+              0.1747,
+              0.4167
+            ]
+          },
+          "wildfeedback_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 12,
+            "oran": 0.24,
+            "aralik_95": [
+              0.143,
+              0.3741
+            ]
+          }
+        },
+        "kart": {
+          "insan_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 12,
+            "oran": 0.24,
+            "aralik_95": [
+              0.143,
+              0.3741
+            ]
+          },
+          "wildfeedback_etiketine_gore_isabet": {
+            "n": 50,
+            "evet": 10,
+            "oran": 0.2,
+            "aralik_95": [
+              0.1124,
+              0.3304
+            ]
+          }
+        }
+      }
+    }
+  },
+  "not": "Katı altın etiket: iki etiketleyici de 'evet'. Gevşek: en az biri 'evet'. 'uzlasma' yalnızca uzlaşma dosyası verildiyse. Aralıklar %95 Wilson."
+}

@@ -27,7 +27,7 @@ Bütün sayılar `extension/src/data/study-config.json` dosyasındadır; form ge
 1. Araştırmacı katılımcıya onam formunu ve bir **katılımcı kodu** verir (ör. `KAFI-07`; ad ya da e-posta değil).
 2. Katılımcı eklentiyi kurar. Pencerede **Ayarlar → Saha çalışması** sayfasını açar.
 3. Kodu girer, "Onam formunu okudum, imzaladım ve kabul ediyorum" kutusunu işaretler ve **Çalışmayı başlat** der. Sayfa, neyin kaydedildiğini ve neyin kaydedilmediğini başlamadan önce gösterir.
-4. Yapay zekâ sohbetlerini her zamanki gibi kullanır.
+4. Yapay zeka sohbetlerini her zamanki gibi kullanır.
 5. 14 gün sonunda (ya da ayrılırken) aynı sayfada **Çalışma verisini indir** der ve `kafiai_saha_<kod>.json` dosyasını araştırmacıya gönderir. İsterse sonra **Çalışma verimi sil** ile kayıtları siler.
 
 Katılımcı istediği an **Çalışmadan ayrıl** diyebilir; kayıt durur, öneriler her sohbette normal çalışır.
@@ -46,7 +46,7 @@ Kaydedilen her olay şu alanlardan oluşur; başka alan yoktur:
 | `p`, `g`, `l` | Platform, görev türü, uzunluk kovası | Şemadaki kısa listeler |
 | `a` | Anket cevabı | Yapılandırmadaki seçenek kimlikleri (`evet`, `kismen`, `hayir`) |
 
-**Kaydedilmeyenler:** mesajlar, yapay zekânın cevapları, sohbet adresleri, sitenin sohbet kimlikleri, ad, e-posta. Eklenti her olayı yazmadan önce izinli listeyle denetler (`sanitizeEvent`); listede olmayan bir değer, metin dahil, yazılamaz. Bunu testler sınar: uçtan uca senaryoda günlüğe hiçbir mesaj kelimesi ve sohbet adresi girmez (`extension/src/content/study.test.ts`).
+**Kaydedilmeyenler:** mesajlar, yapay zekanın cevapları, sohbet adresleri, sitenin sohbet kimlikleri, ad, e-posta. Eklenti her olayı yazmadan önce izinli listeyle denetler (`sanitizeEvent`); listede olmayan bir değer, metin dahil, yazılamaz. Bunu testler sınar: uçtan uca senaryoda günlüğe hiçbir mesaj kelimesi ve sohbet adresi girmez (`extension/src/content/study.test.ts`).
 
 ## 5. Analiz planı
 

@@ -283,7 +283,7 @@ Kullanıcının iki ya da daha fazla kez memnuniyetsiz olduğu sohbetlerin **%31
 
 **Neden tek bir "doğruluk" yüzdesi yok?** Döngü turları azınlıkta olduğu için hiçbir şey göstermeyen bir sistem bile %95 "doğru" görünürdü. Bu yüzden isabet, yakalama ve 100 sohbetteki uyarı sayısı birlikte veriliyor. Sayılar eklentinin her uyarıda haklı olmadığını da gösteriyor; bu yüzden hiçbir uyarı bir şeyi engellemez.
 
-**Sızıntı denetimi ve insan etiketi.** Replay örneklemindeki sohbetlerin %6,9'u tur modelinin eğitim verisinde de vardı (WildFeedback ve WildChat aynı kaynaktan geliyor). Bunlar çıkarılınca kartın isabeti %30,2'den %29,6'ya iniyor, tabanın da düşmesiyle tabana göre kat aynı kalıyor (6,0 → 6,1). İnsanların etiketlediği MultiTurn Feedback setinde (108 sohbet) eklentinin 27 kartının 27'si insanların "memnuniyetsiz" dediği turda ya da sonrakinde çıkıyor. Ayrıntılar [K55](docs/05_architecture_decisions.md); kör insan etiketlemesi [Bölüm 12](docs/12_kor_etiketleme.md).
+**Sızıntı denetimi ve insan etiketi.** Replay örneklemindeki sohbetlerin %6,9'u tur modelinin eğitim verisinde de vardı (WildFeedback ve WildChat aynı kaynaktan geliyor). Bunlar çıkarılınca kartın isabeti %30,2'den %29,6'ya iniyor, tabanın da düşmesiyle tabana göre kat aynı kalıyor (6,0 → 6,1). İnsanların etiketlediği MultiTurn Feedback setinde (108 sohbet) eklentinin 27 kartının 27'si insanların "memnuniyetsiz" dediği turda ya da sonrakinde çıkıyor. Projeden habersiz iki kişinin kör etiketlemesinde (İngilizcede 299, Türkçede 152 mesaj; uyum kappa 0,66 ile 0,78) kartın isabeti insan etiketiyle %24 ile %26, WildFeedback'e göre %20; yani replay sonucu modelin etiketi yüzünden şişmemiş. Türkçede onarım sinyali %54 ile %58, benzer sinyali %84 ile %94 isabetli. Ayrıntılar [K55](docs/05_architecture_decisions.md) ve [Bölüm 12](docs/12_kor_etiketleme.md).
 
 Kaynak: [`outputs/replay_eval.json`](outputs/replay_eval.json), öneri düzeyinde [`outputs/replay_cards.csv`](outputs/replay_cards.csv), güncel sonuçlar [Bölüm 10](docs/10_deployment.md).
 
@@ -375,7 +375,8 @@ python scripts/evaluate_replay.py --csv            # öneri düzeyinde tablo: ou
 python scripts/evaluate_replay.py --exclude outputs/overlap_wildfeedback_ids.txt --out outputs/replay_eval_ortusmesiz.json
 python scripts/evaluate_external_labels.py --only multiturn   # insan etiketli MultiTurn Feedback
 python scripts/make_label_packages.py              # kör etiketleme paketleri (data/etiketleme/, depoya girmez)
-python scripts/analyze_labels.py --lang en --a etiketler_en-A.csv --b etiketler_en-B.csv
+python scripts/analyze_labels.py --lang en --a outputs/etiketler/etiketler_en-1.csv --b outputs/etiketler/etiketler_en-2.csv
+python scripts/majority_labels.py --lang en --files outputs/etiketler/etiketler_en-1.csv outputs/etiketler/etiketler_en-2.csv outputs/etiketler/etiketler_en-kalibrasyon.csv
 python scripts/analyze_field_study.py saha_dosyalari/   # saha çalışması dosyaları
 ```
 
@@ -431,7 +432,7 @@ SIC_AI_18_Capstone_Group_1/
 
 **Sınırlar**
 
-- Değerlendirme verisi (WildFeedback) çoğunlukla İngilizce ve memnuniyetsizlik etiketi bir dil modeliyle üretildi. Türkçe için büyük ölçekli etiketli veri yok; Türkçe davranış seti ve senaryo testleri bu boşluğu kısmen kapatıyor, insan etiketlemesi için rehber hazır ([Bölüm 11](docs/11_etiket_rehberi.md)).
+- Değerlendirme verisi (WildFeedback) çoğunlukla İngilizce ve memnuniyetsizlik etiketi bir dil modeliyle üretildi. İnsan etiketiyle yapılan kontrol ([Bölüm 12](docs/12_kor_etiketleme.md)) kart isabetini doğruluyor, ama Türkçe örneklem küçük (152 mesaj) ve uzlaşma turu yapılmadı.
 - Yeniden oynatma, kullanıcının bir öneriyi gördükten sonra davranışını değiştirip değiştirmediğini ölçemez; bunun için gerçek kullanıcı çalışması gerekir.
 - ChatGPT uzun sohbetlerde eski turları sayfaya çizmediği için açılan uzun bir sohbetin geçmişi kısmen okunabilir.
 - Copilot yalnızca kişisel hesapta (copilot.microsoft.com) desteklenir.
